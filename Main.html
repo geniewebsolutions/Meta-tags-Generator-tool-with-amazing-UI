@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Tag Generator | Genie Tools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Meta Tag Generator</h1>
+    <div class="toggle-container">
+      <input type="checkbox" id="themeToggle">
+      <label for="themeToggle" class="toggle-switch"></label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="input-section">
+      <div class="input-group">
+        <label>Website Title</label>
+        <input type="text" id="title" placeholder="Enter your website title">
+      </div>
+      <div class="input-group">
+        <label>Description</label>
+        <textarea id="description" rows="3" placeholder="Enter meta description"></textarea>
+      </div>
+      <div class="input-group">
+        <label>Keywords</label>
+        <input type="text" id="keywords" placeholder="e.g. web design, SEO, tools">
+      </div>
+      <div class="input-group">
+        <label>Author</label>
+        <input type="text" id="author" placeholder="Enter author name">
+      </div>
+      <button id="generateBtn">Generate Meta Tags</button>
+    </section>
+
+    <section class="output-section">
+      <h2>Generated Code</h2>
+      <pre><code id="metaOutput"></code></pre>
+      <button id="copyBtn">Copy to Clipboard</button>
+
+      <h2>Live Preview</h2>
+      <div class="preview-box">
+        <h3>Preview of &lt;head&gt; Section</h3>
+        <div id="livePreview"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Genie Web Solutions — All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
